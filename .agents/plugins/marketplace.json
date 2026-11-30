@@ -10,20 +10,6 @@
   },
   "plugins": [
     {
-      "name": "superpowers",
-      "description": "An opinionated software-development methodology delivered as composable skills: brainstorm, plan, TDD, debug, review, ship. Session hooks make the agent actually use them.",
-      "author": {
-        "name": "Jesse Vincent (obra) (original), curated by aiescu",
-        "url": "https://github.com/obra"
-      },
-      "homepage": "https://github.com/obra/superpowers",
-      "license": "MIT",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/obra/superpowers.git"
-      }
-    },
-    {
       "name": "skills",
       "description": "Small, composable engineering skills straight from Matt's .agents directory. Explicitly against process-owning frameworks.",
       "author": {
@@ -35,6 +21,20 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mattpocock/skills.git"
+      }
+    },
+    {
+      "name": "superpowers",
+      "description": "An opinionated software-development methodology delivered as composable skills: brainstorm, plan, TDD, debug, review, ship. Session hooks make the agent actually use them.",
+      "author": {
+        "name": "Jesse Vincent (obra) (original), curated by aiescu",
+        "url": "https://github.com/obra"
+      },
+      "homepage": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/obra/superpowers.git"
       }
     },
     {
