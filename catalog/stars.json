@@ -1,54 +1,54 @@
 {
-  "fetchedAt": "2026-09-04",
+  "fetchedAt": "2026-12-28",
   "stars": {
     "obra/superpowers": {
-      "stars": 281692,
-      "pushedAt": "2026-09-03T18:00:53Z",
+      "stars": 344870,
+      "pushedAt": "2026-12-25T21:18:50Z",
       "spdx": "MIT"
     },
     "mattpocock/skills": {
-      "stars": 249413,
-      "pushedAt": "2026-09-04T08:45:43Z",
+      "stars": 359137,
+      "pushedAt": "2026-12-27T21:34:04Z",
       "spdx": "MIT"
     },
     "multica-ai/andrej-karpathy-skills": {
-      "stars": 210101,
+      "stars": 243591,
       "pushedAt": "2026-04-20T10:05:04Z",
       "spdx": null
     },
     "anthropics/skills": {
-      "stars": 173976,
-      "pushedAt": "2026-09-03T16:37:14Z",
+      "stars": 213032,
+      "pushedAt": "2026-12-22T19:50:01Z",
       "spdx": null
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
-      "stars": 124927,
-      "pushedAt": "2026-09-03T14:13:39Z",
+      "stars": 174456,
+      "pushedAt": "2026-12-27T22:07:15Z",
       "spdx": "MIT"
     },
     "JuliusBrussee/caveman": {
-      "stars": 103432,
-      "pushedAt": "2026-09-04T00:31:14Z",
-      "spdx": "NOASSERTION"
+      "stars": 129163,
+      "pushedAt": "2026-12-23T03:28:39Z",
+      "spdx": "Apache-2.0"
     },
     "addyosmani/agent-skills": {
-      "stars": 92222,
-      "pushedAt": "2026-09-04T06:45:55Z",
+      "stars": 127130,
+      "pushedAt": "2026-12-23T22:32:00Z",
       "spdx": "MIT"
     },
     "Leonxlnx/taste-skill": {
-      "stars": 84269,
-      "pushedAt": "2026-08-24T15:23:56Z",
+      "stars": 134484,
+      "pushedAt": "2026-12-28T14:36:27Z",
       "spdx": "MIT"
     },
     "ComposioHQ/awesome-claude-skills": {
-      "stars": 74459,
-      "pushedAt": "2026-08-10T21:45:44Z",
+      "stars": 82396,
+      "pushedAt": "2026-09-18T07:16:11Z",
       "spdx": null
     },
     "ayghri/i-have-adhd": {
-      "stars": 27069,
-      "pushedAt": "2026-09-01T20:49:17Z",
+      "stars": 68035,
+      "pushedAt": "2026-12-10T06:09:59Z",
       "spdx": "MIT"
     }
   }
